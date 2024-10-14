@@ -1,6 +1,4 @@
 
-# Listado de funcionalidades
-
 1. **PE001 - Intento de recuperación de contraseña fallido**
    - **Funcionalidad**: Login
    - **Tipo**: Funcional - Negativo
@@ -124,5 +122,20 @@
     - **Funcionalidad**: Navbar
     - **Tipo**: Funcional - Positivo
     - **Descripción**: Navegación exitosa a través de las secciones del navbar.
-    - **Video**: [Video prueba PE018](enlace_video_PE018)
+    - **Video**: [Video prueba PE018](enlzace_video_PE018)
     - **Errores**: No
+
+19. **PE019 - Cambio de título y descripción en View Site**
+    - **Funcionalidad**: View Site
+    - **Tipo**: Funcional - Positivo
+    - **Descripción**: El cambio realizado en el título y la descripción se refleja correctamente en la vista previa del sitio.
+    - **Video**: [Video prueba PE019](enlace_video_PE019)
+    - **Errores**: No aplica
+
+20. **PE020 - Cambio de título en View Site con 150 caracteres**
+    - **Funcionalidad**: View Site
+    - **Tipo**: Funcional - Negativo
+    - **Descripción**: Ingreso de un título de 150 caracteres en la vista del sitio provoca desbordamiento y visualización incorrecta.
+    - **Video**: [Video prueba PE020](enlace_video_PE020)
+    - **Errores**: ID 010
+
